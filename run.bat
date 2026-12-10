@@ -1,0 +1,6 @@
+@echo off
+echo Installing required libraries…
+py-3.11 -m pip install -r requirements.txt
+echo Starting AI Assistant…
+py -3.11 main.py
+pause

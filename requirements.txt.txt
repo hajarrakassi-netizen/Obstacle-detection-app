@@ -1,0 +1,6 @@
+opencv-python
+ultralytics
+gTTS
+pygame
+google-genai
+speechRecognition
